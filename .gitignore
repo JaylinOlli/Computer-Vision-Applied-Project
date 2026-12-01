@@ -1,2 +1,6 @@
 *.so
 saved_pytorch3d/
+
+*.so
+saved_pytorch3d/
+.DS_Store
